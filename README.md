@@ -8,11 +8,6 @@ An advanced Geometry Dash bot for Android, powered by Geode.
 
 AwerBot is a Geometry Dash mod designed to provide useful tools for gameplay, macros, recording, rendering and automation.
 
-"Version" (https://img.shields.io/badge/version-1.0.1-blue)
-"Platform" (https://img.shields.io/badge/platform-Android32%20%7C%20Android64-green)
-"Game" (https://img.shields.io/badge/Geometry%20Dash-2.2081-orange)
-"Geode" (https://img.shields.io/badge/loader-Geode-purple)
-
 ---
 
 ✨ Features
@@ -54,7 +49,7 @@ The package includes Android32 and Android64 libraries.
 
 Clone the repository:
 
-git clone https://github.com/YOUR_USERNAME/AwerBot.git
+git clone https://github.com/ghhhuv27-wq/AwerBot.git
 cd AwerBot
 
 Build for Android64:
